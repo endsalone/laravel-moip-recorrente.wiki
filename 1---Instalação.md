@@ -15,7 +15,7 @@ Adicione um __Aliases__ dentro de **config/app.php**
     /*
     * Moip
     */
-    Moip\Recorrente\RecorrenteServiceProvider::class,
+    'MoipRecorrente' => Moip\Recorrente\RecorrenteFacade::class,
     
 No terminal na pasta raiz de seu projeto use o comando
    
