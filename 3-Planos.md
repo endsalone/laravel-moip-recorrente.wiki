@@ -34,6 +34,6 @@
         "days": 30,
         "enabled": true,
         "hold_setup_fee": true
-    },
-  "payment_method": "CREDIT_CARD"
-}
+      },
+      "payment_method": "CREDIT_CARD"
+    }
