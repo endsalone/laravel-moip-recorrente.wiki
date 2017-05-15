@@ -37,3 +37,10 @@
       },
       "payment_method": "CREDIT_CARD"
     }
+
+
+### Ativa um Plano existente
+
+> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-plano).
+    
+    \MoipRecorrente::Plan()->find($id_plano)
