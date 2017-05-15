@@ -1,6 +1,6 @@
 Instale via composer:
 
-    composer install ***
+    composer require endsalone/laravel-moip-recorrente
 
 Adicione um __Provider__ dentro de **config/app.php**
 
