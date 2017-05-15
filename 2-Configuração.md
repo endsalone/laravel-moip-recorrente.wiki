@@ -1,4 +1,5 @@
-###CONFIGURAÇÃO
+
+### CONFIGURAÇÃO
 
 Com seu pacote devidamente instalado, acesse a pasta **config/moiprecorrente.php** e insira os dados de seu **Token e Chave**:
 
