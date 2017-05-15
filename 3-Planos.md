@@ -1,18 +1,18 @@
 ### Listar todos os Planos
 
-> Retorna um json contendo todos os planos. [[Moip Doc]](https://dev.moip.com.br/v1.5/reference#listar-planos).
+> Retorna um json contendo todos os planos. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-planos, '').
 
     \MoipRecorrente::Plan()->all()
     
 ### Buscar Plano
 
-> Retorna um json com o plano encontrado. [[Moip Doc]](https://dev.moip.com.br/v1.5/reference#consultar-plano).
+> Retorna um json com o plano encontrado. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#consultar-plano).
     
     \MoipRecorrente::Plan()->find($id_plano)
 
 ### Criar novo Plano
 
-> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [[Moip Doc]](https://dev.moip.com.br/v1.5/reference#criar-plano).
+> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-plano).
     
     \MoipRecorrente::Plan()->find($id_plano)
 
