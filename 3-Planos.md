@@ -15,7 +15,7 @@
 > Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-plano).
     
     $data = $request->all();
-    return \MoipRecorrente::Plan()->create($data);
+    \MoipRecorrente::Plan()->create($data);
 
 > Os dados esperados pelo MOIP são:
 
