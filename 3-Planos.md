@@ -78,4 +78,3 @@
                 "enabled": false,
                 "hold_setup_fee": true
         }
-}
