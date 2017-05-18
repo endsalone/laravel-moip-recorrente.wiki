@@ -1,12 +1,12 @@
 ### Listar todas Assinaturas
 
-> Retorna um json contendo todas assinaturas. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-assinaturas, '').
+> Retorna um json contendo todas assinaturas. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-assinaturas).
 
     \MoipRecorrente::Subscription()->all()
 
 ### Buscar detalhes de uma Assinatura
 
-> Retorna um json contendo com todas assinaturas. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#consultar-detalhes-de-uma-assinatura, '').
+> Retorna um json contendo com todas assinaturas. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#consultar-detalhes-de-uma-assinatura).
 
     \MoipRecorrente::Subscription()->find($id_assinatura);
 
@@ -37,7 +37,7 @@ Associar assinante existente a um plano
 
 Criar um novo Assinante associando com um plano existente
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja feita com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja feita com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinatura).
 
     $data = $request->all();
     \MoipRecorrente::Subscription()->createWithNewUser($data);
@@ -96,7 +96,7 @@ Criar um novo Assinante associando com um plano existente
 
 ### Cancelar Assinatura
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja cancelada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#cancelar-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja cancelada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#cancelar-assinatura).
 
     \MoipRecorrente::Subscription()->cancel($id_assinatura, $id_assinatura);
 
