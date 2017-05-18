@@ -1,6 +1,6 @@
 ### Listar todos os Planos
 
-> Retorna um json contendo todos os planos. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-planos, '').
+> Retorna um json contendo todos os planos. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-planos).
 
     \MoipRecorrente::Plan()->all()
     
