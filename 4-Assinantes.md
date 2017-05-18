@@ -1,18 +1,18 @@
 ### Listar todos os Assinantes
 
-> Retorna um json contendo todos os assinantes cadastrados no MOIP. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-assinantes, '').
+> Retorna um json contendo todos os assinantes cadastrados no MOIP. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#listar-assinantes).
 
     \MoipRecorrente::Subscriber()->all();
     
 ### Buscar Assinante
 
-> Retorna um json contendo o assinante cadastrado MOIP. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#consultar-assinante, '').
+> Retorna um json contendo o assinante cadastrado MOIP. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#consultar-assinante).
 
     \MoipRecorrente::Subscriber()->find($id_assinante);
     
 ### Criar novo Assinante
 
-> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinante, '').
+> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinante).
 
     $data = $request->all();
     \MoipRecorrente::Subscriber()->create($data);
@@ -53,7 +53,7 @@
 
 _(Não é possível editar os dados do cartão)_
 
-> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#alterar-assinante, '').
+> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#alterar-assinante).
 
     $data = $request->all();
     \MoipRecorrente::Subscriber()->edit($id_do_assinante, $data);
@@ -86,7 +86,7 @@ _(Não é possível editar os dados do cartão)_
 
 _(Não é possível editar os pessoais do assinante)_
 
-> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#atualizar-cartão-do-assinante, '').
+> Retorna um json de sucesso com status 200 caso seja inserido com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#atualizar-cartão-do-assinante).
 
     $data = $request->all();
     \MoipRecorrente::Subscriber()->editBillingInfo($id, $data);
