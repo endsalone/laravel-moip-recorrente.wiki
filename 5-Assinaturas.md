@@ -14,7 +14,7 @@
 
 Associar assinante existente a um plano
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja feita com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja feita com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#criar-assinatura).
 
     $data = $request->all();
     \MoipRecorrente::Subscription()->create($data);
@@ -84,13 +84,13 @@ Criar um novo Assinante associando com um plano existente
 
 ### Suspender Assinatura
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja suspensa com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#suspender-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja suspensa com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#suspender-assinatura).
 
     \MoipRecorrente::Subscription()->suspend($id_assinatura, $id_assinatura);
 
 ### Reativar Assinatura
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja reativada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#reativar-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja reativada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#reativar-assinatura).
 
     \MoipRecorrente::Subscription()->active($id_assinatura, $id_assinatura);
 
@@ -102,7 +102,7 @@ Criar um novo Assinante associando com um plano existente
 
 ### Editar Assinatura existente
 
-> Retorna um json de sucesso com status 200 caso a assinatura seja salva com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#alterar-assinatura, '').
+> Retorna um json de sucesso com status 200 caso a assinatura seja salva com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#alterar-assinatura).
 
     $data = $request->all();
     \MoipRecorrente::Subscription()->edit($id_assinatura, $data);
