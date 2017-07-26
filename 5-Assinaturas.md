@@ -49,37 +49,38 @@ Criar um novo Assinante associando com um plano existente
         "amount": "9990",
         "payment_method": "CREDIT_CARD",
         "plan": {
-        "name": "Plano Especial",
-        "code": "planonew"
-    },
-    "customer": {
-        "code": "cliente01",
-        "email": "nome@exemplo.com.br",
-        "fullname": "Nome Sobrenome",
-        "cpf": "22222222222",
-        "phone_number": "934343434",
-        "phone_area_code": "11",
-        "birthdate_day": "26",
-        "birthdate_month": "04",
-        "birthdate_year": "1986",
-        "address": {
-            "street": "Rua nome da Rua",
-            "number": "170",
-            "complement": "Casa",
-            "district": "Bairro",
-            "city": "São Paulo",
-            "state": "SP",
-            "country": "BRA",
-            "zipcode": "00000000"
+            "name": "Plano Especial",
+            "code": "planonew"
         },
-        "billing_info": {
-             "credit_card": {
-                "holder_name": "Nome Completo",
-                "number": "4111111111111111",
-                "expiration_month": "04",
-                "expiration_year": "15"
-             }
-        }
+        "customer": {
+            "code": "cliente01",
+            "email": "nome@exemplo.com.br",
+            "fullname": "Nome Sobrenome",
+            "cpf": "22222222222",
+            "phone_number": "934343434",
+            "phone_area_code": "11",
+            "birthdate_day": "26",
+            "birthdate_month": "04",
+            "birthdate_year": "1986",
+            "address": {
+                "street": "Rua nome da Rua",
+                "number": "170",
+                "complement": "Casa",
+                "district": "Bairro",
+                "city": "São Paulo",
+                "state": "SP",
+                "country": "BRA",
+                "zipcode": "00000000"
+            },
+            "billing_info": {
+                 "credit_card": {
+                    "holder_name": "Nome Completo",
+                    "number": "4111111111111111",
+                    "expiration_month": "04",
+                    "expiration_year": "15"
+                 }
+            }
+       }
     }
 
 ### Suspender Assinatura
