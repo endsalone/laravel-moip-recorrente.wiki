@@ -80,7 +80,7 @@ Criar um novo Assinante associando com um plano existente
                     "expiration_year": "15"
                  }
             }
-       }
+        }
     }
 
 ### Suspender Assinatura
