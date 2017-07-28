@@ -87,19 +87,19 @@ Criar um novo Assinante associando com um plano existente
 
 > Retorna um json de sucesso com status 200 caso a assinatura seja suspensa com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#suspender-assinatura).
 
-    \MoipRecorrente::Subscription()->suspend($id_assinatura, $id_assinatura);
+    \MoipRecorrente::Subscription()->suspend($id_assinatura);
 
 ### Reativar Assinatura
 
 > Retorna um json de sucesso com status 200 caso a assinatura seja reativada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#reativar-assinatura).
 
-    \MoipRecorrente::Subscription()->active($id_assinatura, $id_assinatura);
+    \MoipRecorrente::Subscription()->active($id_assinatura);
 
 ### Cancelar Assinatura
 
 > Retorna um json de sucesso com status 200 caso a assinatura seja cancelada com sucesso. [(MOIP DOC)](https://dev.moip.com.br/v1.5/reference#cancelar-assinatura).
 
-    \MoipRecorrente::Subscription()->cancel($id_assinatura, $id_assinatura);
+    \MoipRecorrente::Subscription()->cancel($id_assinatura);
 
 ### Editar Assinatura existente
 
