@@ -113,12 +113,13 @@ Criar um novo Assinante associando com um plano existente
     {
         {
             "plan": {
-            "code": "codigo_do_novo_plano"
-        },
-        "amount": "9990",
-        "next_invoice_date": {
-            "day": "05",
-            "month": "01",
-            "year": "2017"
+                "code": "codigo_do_novo_plano"
+            },
+            "amount": "9990",
+            "next_invoice_date": {
+                "day": "05",
+                "month": "01",
+                "year": "2017"
+            }
         }
     }
